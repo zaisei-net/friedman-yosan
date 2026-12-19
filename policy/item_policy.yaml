@@ -25,9 +25,9 @@ policies:
   # === 地方交付税 ===
   - match: {ministry: 総務省, keyword: 地方交付税交付金}
     friedman: []
-    retain: 0.3
-    measure: 大幅削減
-    note: 地方政府も同様改革を前提に、地方歳出半減後の必要交付額のみ。
+    retain: 0.0
+    measure: 廃止
+    note: 地方交付税・譲与税・地方消費税の清算は廃止（2026-12-20 ユーザー決定。一層制シナリオ S1 と同じ）。
 
   # === 防衛 ===
   - match: {ministry: 防衛省, keyword: ""}
