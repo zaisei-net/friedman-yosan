@@ -94,6 +94,7 @@ docs/
   local_tax_catalog.md         地方税と、地方・ピグー課税に関わる国税の一覧
   local_tax_settlement_check.md 地方税の清算・帰属の点検
   tax_transfer_classification.md 国税・地方税・公課の間で移すかどうかの分類
+  corporate_local_tax.md       法人にかかる地方の税への基準の当てはめと、小さな政府の国・地域の実例
   gg_sna_sector.md             公課の納付先の国民経済計算上の部門
   gg_precedents.md             一般政府の外に置く積立制度の前例
   decisions_audit_2026-12-20.md 決定済み方針と試算の設定の突き合わせ

@@ -15,3 +15,5 @@ data/yen_grid_daily.xlsx
 # 旧歳入シミュレーション（照合用）と民法404条の資料は非公開側（.git-private）で管理する
 output/friedman_revenue_r8.csv
 docs/minpo404_visual.html
+# IMF の取得データ（非公開側で管理。raw と構造定義は手元だけに置く）
+data/imf/
