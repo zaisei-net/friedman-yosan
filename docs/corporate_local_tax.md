@@ -82,7 +82,7 @@
 | ノルウェー | 勤労所得と資本所得を合わせた「一般所得」に一律 22%。県・市・国で分け合う | 一般所得として地方の税もかかる | 地方は勤労と資本の両方に課税する。国は勤労所得にだけ累進の上乗せ（段階税）をかける |
 
 - 本資料の論点（地方が給与にだけ課税し、国が法人の所得に課税する形）に当たるのは、スウェーデンとフィンランドである。デンマークとノルウェーは当たらない。
-- ノルウェーは、一般所得の税率（22%）を法人の税率にそろえていると理解している（法人の税率は確かめていない）。地方の取り分を含めた一律の税率を法人の税率と等しくする形で、4.1 の式と同じ考え方に立つ。
+- ノルウェーの法人の税率は 22% で、個人の一般所得の税率（22%、地方の取り分を含む）と等しい。法人の税率は、OECD「法人税統計」の法定税率のデータ（2025年、国の税率・合計とも 22%）で確かめた。地方の取り分を含めた一律の税率を法人の税率と等しくする形で、4.1 の式と同じ形である。政府が両者を意図してそろえているかは、政府の文書（予算案の税制の章）を取得できず、確かめていない。
 
 国と地方を、税率や支出を自分で選ぶ主体として見ると、次の効果がある。
 
@@ -110,6 +110,7 @@
 - スウェーデン：Deloitte, "Sweden Highlights 2023"（地方の所得税は勤労所得にだけかかる）https://www.deloitte.com/content/dam/assets-shared/docs/services/consulting/2024/dttl-tax-swedenhighlights-2023.pdf 、PwC, "Sweden: Taxes on personal income"（資本所得は一律 30%）https://taxsummaries.pwc.com/sweden/individual/taxes-on-personal-income 、Statistics Sweden, "Local taxes 2025" https://scb.se/en/finding-statistics/statistics-by-subject-area/public-finances/local-government-finances/local-taxes/pong/statistical-news/local-taxes-2025
 - フィンランド：Finnish Tax Administration, "Tax bases" https://vero.fi/en/individuals/tax-cards-and-tax-returns/tax_card/tax-rate-and-income-ceiling/tax-bases/ 、PwC, "Finland: Taxes on personal income" https://taxsummaries.pwc.com/finland/individual/taxes-on-personal-income
 - デンマーク：Statistics Denmark, "Local Government Personal Income Taxation and Church Tax: Statistical presentation" https://www.dst.dk/en/Statistik/dokumentation/documentationofstatistics/local-government-personal-income-taxation-and-church-tax/statistical-presentation 、PwC, "Denmark: Taxes on personal income" https://taxsummaries.pwc.com/denmark/individual/taxes-on-personal-income
+- ノルウェーの法人の税率：OECD, Corporate Tax Statistics, Statutory corporate income tax rates（DSD_TAX_CIT@DF_CIT, 2025）、PwC, "Norway: Taxes on corporate income" https://taxsummaries.pwc.com/norway/corporate/taxes-on-corporate-income
 - ノルウェー：Skatteetaten, "What are you liable to pay tax on in Norway?" https://www.skatteetaten.no/en/person/foreign/are-you-intending-to-work-in-norway/the-tax-return/what-are-you-liable-to-pay-tax-on-in-norway/ 、PwC, "Norway: Taxes on personal income" https://taxsummaries.pwc.com/norway/individual/taxes-on-personal-income
 
 ## 5. 小さな政府の国・地域の実例
