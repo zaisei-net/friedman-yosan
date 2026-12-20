@@ -143,6 +143,47 @@
 - 法人の所得や事業の規模に地方が課税し、従業者数などで割り振る国（チリ、韓国）は、歳出/GDP が 25% を超える側にある。
 - ただし台湾は、国税の一部を算式で地方に配っている。法人課税を国に一本化した国でも、地方への財政移転の扱いは別に決まっている。
 
+
+### 歳出/GDP が 25% 以下の高所得・高中所得の国・地域
+
+上の表に加え、一般政府の歳出の名目GDP比（IMF「世界経済見通し」、2024年）が 25% 以下で、世界銀行の所得区分が高所得または高中所得の国・地域を、各国の法令で確かめた（2026-12-21）。法人の所得、付加価値、給与、資産（不動産を除く）、売上高のいずれかを課税標準とし、地方が課す税を対象とした。規模によらない定額の手数料と、国の税の収入を地方に配る仕組みは、別に記した。台湾は世界銀行の一覧に載っていないので、高所得として扱った。
+
+| 国・地域（区分、歳出/GDP） | 事業の規模に応じた地方の税 | 確かめたこと |
+|---|---|---|
+| コスタリカ（高、18.6%） | あり | 市（カントン）の営業許可税（市町村法典 Ley 7794 88条）。税率は国会が市ごとの法律で定め、例えばアラフエラ中央は前年の売上高の 0.15%（Ley 8236 5条・7条）。本拠が市の外でも、その市の支店の売上高で計算する（同2条） |
+| パナマ（高、23.1%） | あり | 地区で行う商工業の活動に課す（Ley 106 de 1973 74条・75条）。資本、売上高、従業員数などで区分し、区分ごとの額を課す（同94条）。市議会が定める（同17条8号）。各地区で行う活動に課す |
+| プエルトリコ（高、22.0%） | あり | 市の営業許可税。売上高に、金融業は 1.5% 以下、その他は 0.5% 以下の率を、市議会が定める（Código Municipal Ley 107-2020 7.200条・7.201条・7.202条）。各市に帰属する売上高に課し、帰属が分からない場合は床面積または顧客数で按分する（7.200条(h)） |
+| パラグアイ（高中、20.8%） | あり | 市の営業許可税。課税標準は資産で、その市にある資産の額で計算し、他の市にある資産は差し引く（Ley 620/1976 5条、アスンシオンは Ley 881/1981 5条）。税率の表は国の法律が定め、市は法律の範囲で決める（Ley 3966/2010 36条h） |
+| ドミニカ共和国（高中、19.4%） | 一般の事業にはなし | 市の税は国の税と重ねてはならない（Ley 176-07 274条）。道路を使う公益事業には、その市での請求額の 3% を課す（同284条） |
+| ペルー（高中、22.2%） | なし | 地方税は固定資産税、不動産取得税、自動車税、遊技などの税である（D.Leg. 776 6条）。売上税の 2% を基金に入れ、市町村に指数で配る（同76条） |
+| グアテマラ（高中、13.3%） | なし | 地方の税は国会が定めたものに限る（Decreto 12-2002 100条b） |
+| ガイアナ（高、22.6%） | なし | 市の主な財源は不動産の評価額にかける税である（Cap. 28:01 206条） |
+| インドネシア（高中、16.8%） | なし | 県・市の税は、土地建物税、飲食・ホテルなどの消費の税、広告税などである（法律2022年第1号） |
+| ベトナム（高中、18.6%） | なし | 税は国会が定める。付加価値税は国 70%、地方 30% に分ける（国家予算法2025年第89号19条・36条） |
+| タイ（高中、22.6%） | なし | 付加価値税の地方分（税率の 1/9）は、国が全国一律で徴収する（歳入局） |
+| マレーシア（高中、24.0%） | なし | 地方の営業許可は手数料である（地方政府法1976年 107条）。サバ州とサラワク州は、石油製品の売上に州の税を課す |
+| スリランカ（高中、18.9%） | 廃止 | 州の事業売上税は 2010 年以後に廃止した（中部州歳入局） |
+| カザフスタン（高中、22.6%） | なし | 地方議会が変えられるのは、個人の住宅の財産税の係数である（税務当局アルマトイ支部） |
+| イラン（高中、15.9%） | なし（禁止） | 地方の賦課金は土地・建物・広告などに限り、課税所得への賦課を禁じる（地方収入法1401年 2条）。付加価値税の一部を市・村に人口で配る |
+| トルクメニスタン（高中、14.5%） | 国の税として | 都市と集落の整備の負担金は、法人の課税利益の 1.5% で、国の税法典が定め、全額が地方の予算に入る（税法典 7条・208条） |
+| 赤道ギニア（高中、17.7%） | なし | 市は国の税と同じ課税標準を使えない（Ley 1/2003 241条） |
+| ガボン（高中、24.7%） | 国の税として | 営業許可税は、国の税法典が業種と等級ごとの額を定める（一般税法典 252〜271条） |
+| バハマ（高、20.7%） | 国の税として | 売上高に応じた事業許可税は国の税で、地区に還付する（Local Government Bill 2024 81条） |
+| アンティグア・バーブーダ（高、20.2%） | なし | バーブーダ評議会は飲食店などの業種に課税できるが、規模に応じた課税標準はない（Cap. 44 19条） |
+| セントルシア（高中、24.7%） | なし | 営業許可料は国の手数料で、在庫の額の段階ごとの定額である（Trade Licences Act 8条） |
+| アルバ（高、21.9%） | なし | 税は国の条例で課す（憲法 V.11条） |
+| サンマリノ（高、20.9%） | なし | 地区の財源は国の予算からの交付金である（Legge 158/2020 33条） |
+| マカオ（高、24.8%） | なし | 市の組織は政治権力を持たない機関である（基本法95条） |
+
+分かることは次のとおりである。
+
+- 地方が事業の規模に応じて課税する例は、中南米の4つ（コスタリカ、パナマ、プエルトリコ、パラグアイ）である。課税標準は売上高か資産で、法人の所得や付加価値に地方が課税する例は見つからなかった。
+- この4つは、どれも各市への割当てを事実（その市の事業所の売上高、その市にある資産）で決める。算式で割り振るのは、プエルトリコの、事実で分けられない場合だけである。
+- アジア、中東、アフリカの国では、地方の税は不動産と消費にかかる税が中心である。国の税の収入を地方に配る国（ベトナム、タイ、イラン、ペルー）はある。
+- 歳出が小さい理由は国によって違う。資源の収入が大きい国（アラブ首長国連邦、トルクメニスタン、イラン、赤道ギニア、ガボン、ガイアナ、カザフスタン）、人口の小さい国・地域、アメリカの連邦政府が年金や高齢者の医療保険を払うプエルトリコは、日本と比べる材料として弱い。
+
+この表の出典のうち、ペルー、グアテマラ、トルクメニスタン、ガボンなどは政府のサイトではない法令集の写しによる。URL は次の出典の節に記した。
+
 ### 出典
 
 - IMF World Economic Outlook（SDMX API、GGX_NGDP、2024年）：https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/.GGX_NGDP.A?startPeriod=2024&endPeriod=2024
@@ -154,3 +195,28 @@
 - 香港 基本法 第4章・第5章：https://www.basiclaw.gov.hk/en/basiclaw/chapter4.html 、https://www.basiclaw.gov.hk/en/basiclaw/chapter5.html
 - チリ Decreto 2385（地方収入法の整理版）：https://www.bcn.cl/leychile/navegar?idNorma=18967
 - 韓国 地方税法：https://www.law.go.kr/법령/지방세법
+- 世界銀行 所得区分（API）：https://api.worldbank.org/v2/country?format=json&per_page=400
+- コスタリカ 市町村法典：https://www.tse.go.cr/pdf/normativa/codigomunicipal.pdf 、Ley 8236：https://costa-rica.justia.com/nacionales/leyes/ley-8236/gdoc
+- パナマ Ley 106（改正を含む写し）：https://amupa.org.pa/wp-content/uploads/2024/06/LEY-106-con-modificaciones.-A.V.pdf
+- プエルトリコ Ley 107-2020 第7編：https://www.lexjuris.com/lexlex/Leyes2020/lexl2020107-VII.htm
+- ドミニカ共和国 Ley 176-07：https://republica-dominicana.justia.com/nacionales/leyes/ley-176-07/gdoc
+- パラグアイ Ley 620：https://www.bacn.gov.py/leyes-paraguayas/3506/ley-n-620-establece-el-regimen-tributario-para-las-municipalidades-del-interior-del-pais 、Ley 881：https://www.bacn.gov.py/leyes-paraguayas/3505/ley-n-881-establece-el-regimen-tributario-y-de-otros-recursos-para-la-municipalidad-de-asuncion 、Ley 3966：https://www.bacn.gov.py/leyes-paraguayas/969/ley-n-3966-organica-municipal
+- ペルー D.Leg. 776（1993年の原文の写し）：https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_peru_0776_1993.htm
+- グアテマラ Decreto 12-2002（写し）：https://pdba.georgetown.edu/Decen/Guatemala/gu_codigomunicipal.html
+- ガイアナ Cap. 28:01：https://faolex.fao.org/docs/pdf/guy204580.pdf
+- インドネシア 財務省財政均衡総局の手引き：https://djpk.kemenkeu.go.id/wp-content/uploads/2023/07/Konsep-Buku-Pedum-PDRD-Kabupaten-atau-Kota-Revisi.pdf
+- ベトナム 国家予算法2025年第89号（英訳）：https://english.luatvietnam.vn/law-no-89-2025-qh15-on-the-state-budget-dated-june-25-2025-of-the-national-assembly-405621-doc1.html
+- タイ 歳入局：https://www.rd.go.th/59935.html
+- マレーシア 地方政府法：https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20171.pdf
+- スリランカ 中部州歳入局：https://revenue.cp.gov.lk/turnover-tax/
+- カザフスタン 税務当局アルマトイ支部：https://www.gov.kz/memleket/entities/kgd-almaty/documents/details/840513?lang=ru
+- イラン 地方収入法：https://rc.majlis.ir/fa/law/print_version/1748781
+- トルクメニスタン 税法典（写し）：https://prg.kz/m/amp/document/30415652
+- 赤道ギニア Ley 1/2003：https://faolex.fao.org/docs/pdf/eqg199365.pdf
+- ガボン 一般税法典2025年版（写し）：https://xqkaraihiqqfcasmduuh.supabase.co/storage/v1/object/public/legal-documents/CGI-Gabon-2025.pdf
+- バハマ Local Government Bill 2024：https://cdn.bahamas.gov.bs/tenant/tenantministryofattorneygenera/documents/LOCAL-GOVERNMENT-BILL-2024-20250428081815.pdf
+- アンティグア・バーブーダ Cap. 44：https://laws.gov.ag/wp-content/uploads/2018/08/cap-44.pdf
+- セントルシア Trade Licences Act：https://www.attorneygeneralchambers.com/laws-of-saint-lucia/trade-licences-act/section-8
+- アルバ 憲法（写し）：https://media.unesco.org/sites/default/files/webform/r2e002/59f2293f7c9cc0d8ee760a5d70fcf82419ba585f.pdf
+- サンマリノ Legge 158/2020：https://www.consigliograndeegenerale.sm/on-line/home/in-evidenza-in-home-page/documento17119644.html
+- マカオ 基本法（英訳）：https://www.wipo.int/wipolex/en/text/185958
