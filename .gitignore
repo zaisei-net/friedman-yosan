@@ -18,3 +18,5 @@ docs/minpo404_visual.html
 # IMF の取得データ（非公開側で管理。raw と構造定義は手元だけに置く）
 data/imf/
 data/oecd/
+policy/analysis_notes_private.md
+drafts/

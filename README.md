@@ -126,7 +126,7 @@ docs/
 
 - 方針はすべて gamishi（リポジトリの管理者）が決めた。政府の役割を①〜⑩に限ること、数値目標、税制（フラットタックス、消費税5%など）、どの歳出をどれだけ残すか、公課の判定の基準、一般政府への広げ方である。決めた方針は policy/decisions.md に記録している。
 - 方針の一部は、Claude（Anthropic の AI）との対話の中で検討した。対話の記録の要約は docs/chat-records.md にある。
-- スクリプト（analysis/）、方針表（policy/item_policy.yaml）、試算の結果（output/）、資料（docs/）の大部分は、Claude Code（Anthropic の AI）が gamishi の指示にもとづいて書いた。各科目への方針の当てはめの案も Claude Code が作り、gamishi が確かめて直した。
+- スクリプト（analysis/）、試算の設定ファイル（policy/item_policy.yaml）、試算の結果（output/）、資料（docs/）の大部分は、Claude Code（Anthropic の AI）が gamishi の指示にもとづいて書いた。各科目への方針の当てはめの案も Claude Code が作り、gamishi が確かめて直した。
 - 予算書の数値は財務省の予算書・決算書データベースから機械的に読み込んでいる。読み込みの検査（合計が公式の額と一致するかなど）はスクリプトの中にある。
 - gamishi は、Claude Code が報告した試算の結果と判断の理由を読み、手元のデータや資料と適宜照合した。矛盾があれば質問し、誤りを直させた。なお、専門家による査読は経ていない。
 
