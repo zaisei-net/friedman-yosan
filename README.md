@@ -89,7 +89,7 @@ output/
   revenue_reform_r8.csv        歳入 公課ごとの改革の試算（43項目）
   classify_ippan_r8.csv        一般会計の分類結果
   pension_transition_burden.csv 年金の移行の費用の世代別負担
-  pension_land_tax_scenarios.csv 地価税の場合の世代別負担のシナリオ（48通り）
+  pension_land_tax_scenarios.csv 地価税の場合の世代別負担のシナリオ
 policy/
   item_policy.yaml             歳出の分類ポリシー定義
   decisions.md                 決定済みの政策方針
