@@ -12,7 +12,9 @@
   国民移転勘定（2004年、日本）の年齢別の私的消費から、世帯の中と世帯の間の私的な移転の純受取を引き、
   払っている人の年齢に付け替えた1人あたりの額を、2027年の年齢別人口に掛けて配分する。
   消費は、消費税がかからない医療と教育を除いたものを使う（持ち家の帰属家賃は除けていない）。
-- 地価税と消費税では、課税する期間に世代が年を取ることは扱わない（報告書の試算と同じ置き方）。
+- 地価税と消費税は、まず、課税する期間に世代が年を取ることを扱わない形（報告書の試算と同じ置き方）で計算する。
+  消費税は、地価税のシナリオ（analysis/pension_land_tax_scenarios.py）と同じ条件で比べるため、
+  2028〜2090年に毎年同じ額を集め、各年の年齢別人口に1人当たりの消費を掛けた額で配る形も計算する（出生中位と出生低位）。
 - 国債は、2050〜2090年に毎年同じ額を償還し、その財源をその年の 20〜64歳の人が人数に応じて負担するとする。
   人数は将来推計人口（令和5年推計）による。出生中位と出生低位（どちらも死亡中位）の2つの仮定で計算する。2027年にまだ生まれていない人の分は、将来の世代の負担とする。
 
@@ -35,6 +37,7 @@ OUT = os.path.join(ROOT, 'output', 'pension_transition_burden.csv')
 DEBT = 792.0  # 兆円
 BASE_YEAR = 2027
 REPAY_YEARS = range(2050, 2091)
+LEVY_YEARS = range(2028, 2091)
 WORK_AGES = range(20, 65)
 
 # 世代（2027年の年齢）。世帯主の年齢階級との対応も示す。
@@ -84,6 +87,36 @@ def consumption_shares(nta_rows, pop_rows):
     return [t / s for t in totals]
 
 
+def consumption_yearly_shares(nta_rows, pop_rows):
+    """1人当たりの消費（払っている人の年齢に付け替えたもの）を年齢ごとに固定し、各年の税を各年の人口で配る。"""
+    per_capita = {}
+    for r in nta_rows:
+        funded = (float(r['private_consumption_other'])
+                  - float(r['intrahousehold_consumption_other_net'])
+                  - float(r['interhousehold_net']))
+        per_capita[int(r['age'])] = funded / float(r['population'])
+    top = max(per_capita)
+    pop = {}
+    for r in pop_rows:
+        pop.setdefault(int(r['year']), {})[int(r['age'])] = float(r['pop_thousand'])
+    acc = [0.0] * len(COHORTS)
+    future = 0.0
+    for y in LEVY_YEARS:
+        paid = {a: p * per_capita[min(a, top)] for a, p in pop[y].items()}
+        s = sum(paid.values())
+        for a, v in paid.items():
+            w = v / s / len(LEVY_YEARS)
+            age_2027 = a - (y - BASE_YEAR)
+            if age_2027 < 0:
+                future += w
+                continue
+            for i, (_, lo, hi, _) in enumerate(COHORTS):
+                if lo <= age_2027 <= hi:
+                    acc[i] += w
+                    break
+    return acc, future
+
+
 def bond_shares(pop_rows):
     pop = {(int(r['year']), int(r['age'])): float(r['pop_thousand']) for r in pop_rows}
     acc = [0.0] * len(COHORTS)
@@ -112,6 +145,11 @@ def main():
                               read_csv(os.path.join(DATA, 'ipss_2023_medium_pop_2027_2090.csv')))
     names = [c[0] for c in COHORTS] + [FUTURE]
     table = {'地価税': land + [0.0], '消費税': cons + [0.0]}
+    nta = read_csv(os.path.join(DATA, 'nta_japan_2004.csv'))
+    for key, fname in (('消費税・各年（出生中位）', 'ipss_2023_medium_pop_2027_2090.csv'),
+                       ('消費税・各年（出生低位）', 'ipss_2023_low_pop_2027_2090.csv')):
+        c, cf = consumption_yearly_shares(nta, read_csv(os.path.join(DATA, fname)))
+        table[key] = c + [cf]
     for key, fname in (('国債（出生中位）', 'ipss_2023_medium_pop_2027_2090.csv'),
                        ('国債（出生低位）', 'ipss_2023_low_pop_2027_2090.csv')):
         bond, bond_future = bond_shares(read_csv(os.path.join(DATA, fname)))

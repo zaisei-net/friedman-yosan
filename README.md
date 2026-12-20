@@ -82,6 +82,8 @@ analysis/
   summary_combined.py          歳出・歳入の統合サマリー
   pension_transition_burden.py 年金の移行の費用の世代別負担（地価税・消費税・国債）
   pension_land_tax_scenarios.py 年金の移行の費用を地価税で賄う場合の世代別負担のシナリオ
+  redistribution_scenarios.py  国から地方への再分配の形ごとの国の歳出
+  medical_copay_scenarios.py   医療の自己負担を引き上げる時期ごとの国の医療保険の費用
 output/
   friedman_items_r8.csv        一般会計 科目別削減試算（760行）
   friedman_ippan_moku_r8.csv   一般会計 目別削減試算
@@ -90,6 +92,8 @@ output/
   classify_ippan_r8.csv        一般会計の分類結果
   pension_transition_burden.csv 年金の移行の費用の世代別負担
   pension_land_tax_scenarios.csv 地価税の場合の世代別負担のシナリオ
+  redistribution_scenarios.csv 地方への再分配のシナリオ
+  medical_copay_scenarios.csv  医療の自己負担の引き上げの時期のシナリオ
 policy/
   item_policy.yaml             歳出の分類ポリシー定義
   decisions.md                 決定済みの政策方針
