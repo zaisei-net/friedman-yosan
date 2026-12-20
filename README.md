@@ -80,12 +80,16 @@ analysis/
   classify_ippan.py            一般会計の分類（docs/classify_ippan.html を生成）
   flat_tax_model.py            フラットタックス（所得税・法人税統合）の税収モデル
   summary_combined.py          歳出・歳入の統合サマリー
+  pension_transition_burden.py 年金の移行の費用の世代別負担（地価税・消費税・国債）
+  pension_land_tax_scenarios.py 年金の移行の費用を地価税で賄う場合の世代別負担のシナリオ
 output/
   friedman_items_r8.csv        一般会計 科目別削減試算（760行）
   friedman_ippan_moku_r8.csv   一般会計 目別削減試算
   friedman_tokubetsu_moku_r8.csv 特別会計 目別削減試算
   revenue_reform_r8.csv        歳入 公課ごとの改革の試算（43項目）
   classify_ippan_r8.csv        一般会計の分類結果
+  pension_transition_burden.csv 年金の移行の費用の世代別負担
+  pension_land_tax_scenarios.csv 地価税の場合の世代別負担のシナリオ（48通り）
 policy/
   item_policy.yaml             歳出の分類ポリシー定義
   decisions.md                 決定済みの政策方針
