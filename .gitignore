@@ -12,3 +12,6 @@ data/*.xls
 # 為替分析のデータは非公開側（.git-private）で管理する
 data/fx/
 data/yen_grid_daily.xlsx
+# 旧歳入シミュレーション（照合用）と民法404条の資料は非公開側（.git-private）で管理する
+output/friedman_revenue_r8.csv
+docs/minpo404_visual.html

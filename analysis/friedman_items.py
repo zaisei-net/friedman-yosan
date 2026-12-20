@@ -846,7 +846,7 @@ def main():
             w.writerow(r)
         w.writerow({"所管":"【合計】","元額_億円":total_oku,"残す額_億円":total_retain,"削減額_億円":total_oku-total_retain})
 
-    GDP = 6_000_000
+    GDP = 6_919_000  # 名目GDP 691.9兆円（令和8年度の政府見通し）
     print(f"\n=== 令和8年度 一般会計 フリードマン削減試算（科目別） ===")
     print(f"科目数（項）: {len(items)}")
     print(f"元の総額: {total_oku:,}億円（公式: 1,223,092億円）")

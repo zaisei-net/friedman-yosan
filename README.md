@@ -45,7 +45,7 @@
 | | 元の金額 | 削減後 | 削減率 |
 |---|---|---|---|
 | 一般会計（760科目） | 122.3兆円 | 54.2兆円 | **55.7%** |
-| 名目GDP比（令和8年度の見通し 691.9兆円） | 17.7% | 7.8% | — |
+| 名目GDP比（令和8年度の見通し 691.9兆円） | 17.7% | 7.8% | ― |
 
 > 地方交付税は、旧交付税特別会計の借入金の返済分（支払利子と年1兆円の償還）だけを残している。
 >
@@ -84,12 +84,19 @@ output/
   friedman_items_r8.csv        一般会計 科目別削減試算（760行）
   friedman_ippan_moku_r8.csv   一般会計 目別削減試算
   friedman_tokubetsu_moku_r8.csv 特別会計 目別削減試算
-  friedman_revenue_r8.csv      歳入 74項目の改革シミュレーション
+  revenue_reform_r8.csv        歳入 公課ごとの改革の試算（43項目）
   classify_ippan_r8.csv        一般会計の分類結果
 policy/
   item_policy.yaml             歳出の分類ポリシー定義
   decisions.md                 決定済みの政策方針
+  car_inspection_reform.md     車検と強制保険の改革の設計案
 docs/
+  local_tax_catalog.md         地方税と、地方・ピグー課税に関わる国税の一覧
+  local_tax_settlement_check.md 地方税の清算・帰属の点検
+  tax_transfer_classification.md 国税・地方税・公課の間で移すかどうかの分類
+  gg_sna_sector.md             公課の納付先の国民経済計算上の部門
+  gg_precedents.md             一般政府の外に置く積立制度の前例
+  decisions_audit_2026-12-20.md 決定済み方針と試算の設定の突き合わせ
   yosan_ref.html               令和8年度予算総則の閲覧ページ
   classify_ippan.html          一般会計の分類一覧
 ```

@@ -694,7 +694,7 @@ with open(out_path, "w", newline="", encoding="utf-8-sig") as f:
 active = [r for r in moku_rows if not r["除外"]]
 total_g = sum(r["元額_億円"] for r in active)
 total_k = sum(r["残す額_億円"] for r in active)
-GDP = 6_000_000
+GDP = 6_919_000  # 名目GDP 691.9兆円（令和8年度の政府見通し）
 
 print("=" * 65)
 print("  特別会計 目レベル フリードマン削減試算 令和8年度")
