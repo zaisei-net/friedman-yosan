@@ -96,6 +96,7 @@ docs/
   tax_transfer_classification.md 国税・地方税・公課の間で移すかどうかの分類
   corporate_local_tax.md       法人にかかる地方の税への基準の当てはめと、小さな政府の国・地域の実例
   international_subcentral_tax.md 州・地方の税収の国際比較（一般政府の歳出の名目GDP比との関係）
+  hall_rabushka_flat_tax.md    ホールとラブシュカのフラットタックスの案の要約
   gg_sna_sector.md             公課の納付先の国民経済計算上の部門
   gg_precedents.md             一般政府の外に置く積立制度の前例
   decisions_audit_2026-12-20.md 決定済み方針と試算の設定の突き合わせ
