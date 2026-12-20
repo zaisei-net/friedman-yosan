@@ -47,6 +47,71 @@
 5. 2以上の市町村にわたる償却資産と大規模償却資産の扱い（一層制にすれば、大規模償却資産の道府県分の問題はなくなる）。
 6. 法人税割と地方法人税の額を、国の法人税額の変化に連動させるか。
 
+7. 法人と個人の税率の関係（4.1）と、国と地方の配分の論点（4.2）をどう扱うか。
+
+### 4.1 法人税率と住民税率の上限を結びつける案
+
+2026-12-20 に gamishi が示した案である。
+
+- 法人税率 ＝ 地方の住民税（所得割）の税率の上限 ＋ 国のフラットな所得税率
+- 地方は、上限の範囲で住民税の税率を決める。上限は法律で決め、法人税率をそれに合わせる。法人税率から上限を決める形にすると、国が法人税率を上げるたびに地方の上限も上がり、国と地方が同時に税率を上げやすくなるためである。
+- 配当は個人の段階で課税しない。法人の段階で上限いっぱいの税率をかけたうえ配当にも課税すると、法人の所得の負担が個人より重くなるためである。法人の段階で課税を完結させる形は、シンガポール（一段階課税）と香港に例がある（Claude Code の理解で、確かめていない）。
+- 地方が上限いっぱいの税率をかける地域では、個人と法人の合計の税率が一致し、法人にするかどうかで税の差は生じない。税率が上限より低い地域では法人の方が重くなり、その差は上限と実際の税率の差までである。
+- 今の試算の値（国の所得税率 7.8%、住民税の所得割の標準の税率 10%）を当てはめると、法人税率は 17.8% になる。今の試算は法人税を 7.8% で計算しているので、採るなら法人税と住民税の所得割の試算をやり直す。
+- 世界最低税率（OECD の第2の柱、15%）を下回らないよう、法人税は会計上の利益にもとづく所得への課税として保つ。ホールとラブシュカの案の事業税の課税のベース（docs/hall_rabushka_flat_tax.md）をそのまま採ると、この点でぶつかるおそれがある。
+
+### 4.2 法人と個人で国と地方の配分が違うことの論点
+
+以下は Claude Code の整理である。文献の書誌と要旨は、2026-12-20 に検索で確かめた（出典は小節の末尾）。本文までは読んでいない文献がある。
+
+配分の違いそのものは歪みにならない。歪みになるのは、その結果として法人と個人の合計の税率がずれる場合で、次の誘因が生じる。
+
+- 法人にして所得を会社に残す誘因（合計の税率が個人の方が高い場合）。
+- 経営者が、地方の税がかかる給与を減らし、国の税だけがかかる会社の利益として受け取る誘因。
+- 地方が個人の税率を決めると、上の誘因の強さが地域ごとに変わる。
+
+北欧の二元的所得税（勤労所得には累進の税率、資本所得には一律の税率で課税する）が近い例である。付け替えの誘因を生むのは勤労と資本の税率の差で、その差をどの段階の政府が作ったかによらない。小さな会社の所得を勤労分と資本分に分ける規則が要ることが知られ、ソレンセンはこれを二元的所得税の「アキレス腱」と呼んだ。ノルウェーでは、会社で年300時間を超えて働く株主を「能動的な所有者」とし、その所得を分割する規則を置いた。
+
+北欧4か国の地方の所得税の課税のベースは、次のとおりである（2026-12-20 に確かめた。出典は小節の末尾）。法人の所得への課税は、4か国とも国が行う。
+
+| 国 | 地方の所得税の課税のベース | 資本所得への課税 | 本資料の論点との関係 |
+|---|---|---|---|
+| スウェーデン | 勤労所得だけ（市と県の税率の合計の平均は 32.41%、2025年） | 国が一律 30% | 地方が勤労所得、国が資本所得と法人の所得に課税する形で、本資料の論点に当たる |
+| フィンランド | 勤労所得だけ（市の税率は 4.7〜10.9%、平均 7.54%、2025年） | 国が一律 30%（3万ユーロを超える部分は 34%） | スウェーデンと同じ |
+| デンマーク | 勤労所得と資本所得を合わせた課税所得（市の税率の平均は 25.049%、2026年） | 地方の税もかかる | 地方は勤労と資本の両方に課税する |
+| ノルウェー | 勤労所得と資本所得を合わせた「一般所得」に一律 22%。県・市・国で分け合う | 一般所得として地方の税もかかる | 地方は勤労と資本の両方に課税する。国は勤労所得にだけ累進の上乗せ（段階税）をかける |
+
+- 本資料の論点（地方が給与にだけ課税し、国が法人の所得に課税する形）に当たるのは、スウェーデンとフィンランドである。デンマークとノルウェーは当たらない。
+- ノルウェーは、一般所得の税率（22%）を法人の税率にそろえていると理解している（法人の税率は確かめていない）。地方の取り分を含めた一律の税率を法人の税率と等しくする形で、4.1 の式と同じ考え方に立つ。
+
+国と地方を、税率や支出を自分で選ぶ主体として見ると、次の効果がある。
+
+| 効果 | 内容 | 含意 |
+|---|---|---|
+| 地方どうしの租税競争 | 動きやすい資本に地方が課税すると、地方の公共サービスが過小になる（ズドロウとミエシュコフスキ、1986）。一方、政府を税収を最大にする主体と見れば、地方の間の競争は政府の膨張を抑える。ブレナンとブキャナン（1980）は連邦制をその歯止めとし、地方の間で税収を分け合う仕組みに反対した | 法人の所得は国に置き、地方は土地・住所など動きにくいベースに課税する |
+| 国と地方の同じベースの取り合い | 国と地方が同じベースに課税すると、一方の税率が他方の課税ベースに影響する（キーン、1998、垂直的租税外部性）。合計の税率が高くなりがちとされる | 地方が個人の所得に課税するなら、税率の上限を法律で決める |
+| 地方の説明責任 | 国からの財政移転は、同額の住民の所得の増加より支出を大きく増やす（フライペーパー効果。ハインズとセイラー、1995 が実証研究をまとめている）。国の救済への期待は、地方の予算制約を緩める（コルナイが企業について示したソフトな予算制約を、ロデンらが地方政府に当てはめた） | 再分配を小さくする設計は、地方の支出と負担を結びつける |
+| 地方が企業を受け入れる誘因 | 法人からの税収が地方に入らないと、地方は企業の立地に消極的になりうる | 事業用の土地・建物・償却資産への固定資産税を地方に残す |
+| 割り振りの算式をめぐる政治 | 分割基準や譲与の算式は、地方どうしの綱引きと企業の対応を招く | 法人の課税を国に一本化すれば、その余地がなくなる |
+| 国の行動 | 法人の税収を国が持つと、地方への移転に回す誘因が残る | 移転の基準（人口と課税力の2指標以内など）を法律で縛る |
+| 土地の値段を通じた監視 | 学校などのサービスの良し悪しや固定資産税の重さは地価に表れ、持ち家の住民が地方の政策を監視する（フィッシェル、2001） | 地方の財源を所在地への課税に寄せるほど強く働く |
+
+4.2 の出典（書誌と要旨を確かめたもの）：
+
+- G. R. Zodrow and P. Mieszkowski, "Pigou, Tiebout, property taxation, and the underprovision of local public goods," *Journal of Urban Economics* 19(3), 1986, pp. 356-370. https://ideas.repec.org/a/eee/juecon/v19y1986i3p356-370.html
+- G. Brennan and J. M. Buchanan, *The Power to Tax: Analytical Foundations of a Fiscal Constitution*, Cambridge University Press, 1980. https://www.econlib.org/library/Buchanan/buchCv9.html
+- M. Keen, "Vertical tax externalities in the theory of fiscal federalism," *IMF Staff Papers* 45(3), 1998, pp. 454-485. https://www.imf.org/external/Pubs/FT/staffp/1998/09-98/pdf/keen.pdf
+- J. R. Hines and R. H. Thaler, "Anomalies: The Flypaper Effect," *Journal of Economic Perspectives* 9(4), 1995, pp. 217-226. https://ideas.repec.org/a/aea/jecper/v9y1995i4p217-26.html
+- J. Kornai, "The soft budget constraint," *Kyklos* 39(1), 1986, pp. 3-30. https://ideas.repec.org/a/bla/kyklos/v39y1986i1p3-30.html
+- J. Rodden, G. Eskeland and J. Litvack (eds.), *Fiscal Decentralization and the Challenge of Hard Budget Constraints*, MIT Press, 2003.（書誌は引用している文献による）
+- W. A. Fischel, *The Homevoter Hypothesis*, Harvard University Press, 2001. https://papers.ssrn.com/abstract=294711
+- P. B. Sørensen, "Dual Income Taxation: Why and How?," CESifo Working Paper No. 1551, 2005. https://www.cesifo.org/DocDL/cesifo1_wp1551.pdf
+- Statistics Norway, "The Achilles heel of the dual income tax." https://www.ssb.no/29043/the-achilles-heel-of-the-dual-income-tax
+- スウェーデン：Deloitte, "Sweden Highlights 2023"（地方の所得税は勤労所得にだけかかる）https://www.deloitte.com/content/dam/assets-shared/docs/services/consulting/2024/dttl-tax-swedenhighlights-2023.pdf 、PwC, "Sweden: Taxes on personal income"（資本所得は一律 30%）https://taxsummaries.pwc.com/sweden/individual/taxes-on-personal-income 、Statistics Sweden, "Local taxes 2025" https://scb.se/en/finding-statistics/statistics-by-subject-area/public-finances/local-government-finances/local-taxes/pong/statistical-news/local-taxes-2025
+- フィンランド：Finnish Tax Administration, "Tax bases" https://vero.fi/en/individuals/tax-cards-and-tax-returns/tax_card/tax-rate-and-income-ceiling/tax-bases/ 、PwC, "Finland: Taxes on personal income" https://taxsummaries.pwc.com/finland/individual/taxes-on-personal-income
+- デンマーク：Statistics Denmark, "Local Government Personal Income Taxation and Church Tax: Statistical presentation" https://www.dst.dk/en/Statistik/dokumentation/documentationofstatistics/local-government-personal-income-taxation-and-church-tax/statistical-presentation 、PwC, "Denmark: Taxes on personal income" https://taxsummaries.pwc.com/denmark/individual/taxes-on-personal-income
+- ノルウェー：Skatteetaten, "What are you liable to pay tax on in Norway?" https://www.skatteetaten.no/en/person/foreign/are-you-intending-to-work-in-norway/the-tax-return/what-are-you-liable-to-pay-tax-on-in-norway/ 、PwC, "Norway: Taxes on personal income" https://taxsummaries.pwc.com/norway/individual/taxes-on-personal-income
+
 ## 5. 小さな政府の国・地域の実例
 
 一般政府の歳出の名目GDP比（IMF「世界経済見通し」、2024年）が小さい高所得の国・地域と、参考の国について、法人の所得や事業の規模に地方が課税しているかを、各国の法令や政府のページで確かめた（2026-12-20）。
