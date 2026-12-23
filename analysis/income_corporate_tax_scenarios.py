@@ -22,9 +22,11 @@
   連動：法人税額の 10.3%（現行の税率）とする。
   額で固定：令和8年度の予算額 24,499億円になるよう、移行の時に税率を決める。
   返し終わるまでの年数は、残高 226,178億円、利率は令和8年度の利子 3,773億円の残高に対する割合とし、地方法人税の全額を充てる。
-国の所得税の税率 t は、5〜15% の間で動かす。あわせて、次の2つの額と同じ税収になる t を求める。
-  - 令和8年度の予算の所得税と法人税の合計
-  - いまの改革案の所得税と法人税の合計（policy/revenue_reform_policy.yaml）
+国の所得税の税率 t は、3〜7% の間で動かす。あわせて、所得税と法人税の合計が令和8年度の予算の半分になる t を求める。
+地方法人税の課し方は、次の2つを計算する（額で固定する場合）。
+  上乗せ：法人税率 t + r の外に課す。
+  内訳：法人の負担を t + r のままとし、その中を国の法人税と地方法人税に分ける。地方法人税は、住民税の上限 r に当たる部分から取る。
+    国の法人税が減る分をそのままにする場合の国の税収と、t を上げて補う場合の t を示す。
 前提は flat_tax_model.py と同じく、令和6年の統計を年3%で令和9年に伸ばす。給与は民間給与実態統計による（公務員の給与を含まない）。
 申告の所得は、申告納税額のある者の分（令和6年分 申告所得税標本調査 第1表）である。
 出力：output/income_corporate_tax_scenarios.csv
@@ -44,9 +46,8 @@ OUT = ROOT / "output/income_corporate_tax_scenarios.csv"
 GROWTH = (1 + g) ** 3
 DEDUCTIONS = (150, 200, 250)         # 万円
 LOCAL_CAPS = (0.100, 0.101)
-RATES = (0.05, 0.075, 0.10, 0.125, 0.15)
-REFORM_NOW = (148512 + 87360) / 1e4  # いまの改革案の所得税＋法人税（兆円）
-BUDGET_NOW = R8_BUDGET_INCOME_TAX + CORP_TAX_R8_BUDGET
+RATES = (0.03, 0.04, 0.05, 0.06, 0.07)
+TARGET = (R8_BUDGET_INCOME_TAX + CORP_TAX_R8_BUDGET) / 2  # 予算の所得税＋法人税の半分（兆円）
 DEBT, DEBT_INTEREST, LCT_AMOUNT, LCT_RATE = 22.6178, 0.3773, 2.4499, 0.103
 
 
@@ -106,12 +107,15 @@ def main():
                         _, a, _, b, c = compute(frame, ded, t, r, cut)
                         return a + b + c
                     solved = {}
-                    for name, target in (("予算と同額", BUDGET_NOW), ("いまの改革案と同額", REFORM_NOW)):
+                    for name, target in (("予算の半分", TARGET),):
                         t0, t1 = total(0.0), total(1.0)
                         solved[name] = (target - t0) / (t1 - t0)
                     for label, t in [(f"{x:.1%}", x) for x in RATES] + list(solved.items()):
                         ind, a, loc, b, c = compute(frame, ded, t, r, cut)
                         lct = c * LCT_RATE
+                        cb = c / (t + r)                 # 法人の課税ベース
+                        lr = LCT_AMOUNT / cb             # 所得に対する地方法人税の率
+                        t_up = t + LCT_AMOUNT / (total(1.0) - total(0.0))
                         rows.append({
                             "課税の区切り": frame, "基礎控除(万円)": ded, "住民税所得割の上限": f"{r:.1%}",
                             "法人の即時償却": ex, "tの置き方": label, "所得税率t": round(t, 5),
@@ -121,7 +125,13 @@ def main():
                             "住民税所得割(兆円)": round(loc, 2),
                             "地方法人税・連動(兆円)": round(lct, 2), "連動の返済年数": years(lct) if ex != "導入した年の上限" else "",
                             "地方法人税・額で固定の税率": round(LCT_AMOUNT / c, 4) if c else "",
-                            "額で固定の返済年数": years(LCT_AMOUNT)})
+                            "額で固定の返済年数": years(LCT_AMOUNT),
+                            "上乗せ：法人の負担率": round(t + r + lr, 4),
+                            "内訳：地方法人税の率(所得比)": round(lr, 4),
+                            "内訳：国の法人税の率": round(t + r - lr, 4),
+                            "内訳：補わない場合の国の計(兆円)": round(a + b + c - LCT_AMOUNT, 2),
+                            "内訳：補う場合の所得税率": round(t_up, 4),
+                            "内訳：補う場合の法人の負担率": round(t_up + r, 4)})
     with open(OUT, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()
@@ -130,12 +140,10 @@ def main():
     print(f"法人の所得 {corp:.1f}兆円、即時償却の差し引き増 " + "、".join(f"{k} {v:.1f}" for k, v in exp_cut.items()))
     print(f"個人の所得（令和9年）：給与 {base(wage,0):.1f}、事業 {base(u['事業所得者'],0):.1f}、不動産 {base(u['不動産所得者'],0):.1f}、"
           f"雑 {base(pen,0):.1f}、その他 {base(other,0):.1f}、金融 {FINANCIAL_R9:.1f}")
-    print(f"目標：予算 {BUDGET_NOW:.2f}、いまの改革案 {REFORM_NOW:.2f}")
+    print(f"目標：予算の半分 {TARGET:.2f}")
     for x in rows:
-        if x["基礎控除(万円)"] == 200 and x["住民税所得割の上限"] == "10.0%" and x["tの置き方"] in ("10.0%", "予算と同額", "いまの改革案と同額"):
-            print(x["課税の区切り"], x["法人の即時償却"], x["tの置き方"], f"t={x['所得税率t']:.2%}", "個人ベース", x["個人の課税ベース(兆円)"],
-                  "所得税", x["所得税(兆円)"], "個人事業", x["個人事業への国の課税(兆円)"], "法人税", x["法人税(兆円)"], "国計", x["国の計(兆円)"],
-                  "住民税", x["住民税所得割(兆円)"], "地法連動", x["地方法人税・連動(兆円)"], x["連動の返済年数"], "固定率", x["地方法人税・額で固定の税率"], x["額で固定の返済年数"])
+        if x["住民税所得割の上限"] == "10.0%" and x["tの置き方"] == "予算の半分":
+            print({k: v for k, v in x.items() if k not in ("住民税所得割の上限", "tの置き方", "個人の課税ベース(兆円)")})
 
 
 if __name__ == "__main__":
