@@ -7,11 +7,12 @@
 ### 追加
 
 - 台湾の一般政府の歳出が低い理由を、社会保険を足し戻して日本と比べた資料（docs/taiwan_comparison.md）と、その計算のスクリプト（analysis/taiwan_comparison.py）を足した。
+- IMF の一般政府の歳出に社会保障基金が入っているかを国ごとに確かめた資料（docs/imf_gg_coverage.md）、注記の一覧（output/imf_gg_coverage.csv）、そのスクリプト（analysis/imf_gg_coverage.py）を足した。
 
 ### 変更
 
+- 法人にかかる地方の税の資料（docs/corporate_local_tax.md）と州・地方の税収の国際比較（docs/international_subcentral_tax.md）に、歳出/GDP の値が社会保障基金を含まない国があることを注記した。コスタリカとサンマリノは、含めると 25% を超える。
 - 法人にかかる地方の税の資料（docs/corporate_local_tax.md）に、台湾の歳出の値（GDP の 15.8%）が社会保険の給付を含まないことを注記した。
-
 - 所得税・法人税・住民税の所得割の税率と控除、地方法人税の課し方を、歳入と歳出の全体の収支を見て決める論点とした（policy/decisions.md「これから決める論点」）。
 
 ### 修正

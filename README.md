@@ -84,6 +84,7 @@ analysis/
   pension_land_tax_scenarios.py 年金の移行の費用を地価税で賄う場合の世代別負担のシナリオ
   redistribution_scenarios.py  国から地方への再分配の形ごとの国の歳出
   income_corporate_tax_scenarios.py 所得税・住民税の所得割・法人税の税率の組み合わせごとの税収
+  imf_gg_coverage.py           IMF の一般政府の範囲の注記の一覧
   taiwan_comparison.py         台湾と日本の一般政府の歳出の比較
   medical_copay_scenarios.py   医療の自己負担を引き上げる時期ごとの国の医療保険の費用
 output/
@@ -108,6 +109,7 @@ docs/
   corporate_local_tax.md       法人にかかる地方の税への基準の当てはめと、小さな政府の国・地域の実例
   international_subcentral_tax.md 州・地方の税収の国際比較（一般政府の歳出の名目GDP比との関係）
   taiwan_comparison.md         台湾の一般政府の歳出が低い理由（社会保険を足し戻した日本との比較）
+  imf_gg_coverage.md           IMF の一般政府の歳出の範囲（社会保障基金を含むか）の国ごとの確認
   hall_rabushka_flat_tax.md    ホールとラブシュカのフラットタックスの案の要約
   gg_sna_sector.md             公課の納付先の国民経済計算上の部門
   gg_precedents.md             一般政府の外に置く積立制度の前例
