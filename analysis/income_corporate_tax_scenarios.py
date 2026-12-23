@@ -36,7 +36,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from flat_tax_model import (salary_units_r9, FINANCIAL_R9, CORP_INCOME_BASE_R6, g,
+from flat_tax_model import (salary_brackets, FINANCIAL_R9, CORP_INCOME_BASE_R6, g,
                             R8_BUDGET_INCOME_TAX, CORP_TAX_R8_BUDGET)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -72,7 +72,8 @@ def main():
     exp_cut = {"入れない": 0.0,
                "定常状態": (inv["設備投資"] - inv["減価償却費"]) * GROWTH,
                "導入した年の上限": inv["設備投資"] * GROWTH}
-    wage = salary_units_r9
+    # 階級ごとの給与総額を人員で割った、実際の平均を使う
+    wage = [(p * 1000, amt * 1e4 / (p * 1000) * GROWTH) for _, _, p, amt in salary_brackets]
     biz = u["事業所得者"] + u["不動産所得者"]
     pen = u["雑所得者"]
     other = u["他の区分に該当しない所得者"]
